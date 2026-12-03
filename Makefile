@@ -308,4 +308,4 @@ download-sources:
 	git clone https://git.code.sf.net/p/opencore-amr/vo-amrwbenc --single-branch vo-amrwbenc
 	git clone https://github.com/juha-h/ZRTPCPP.git -b master --single-branch zrtpcpp
 	patch -d g7221 -p1 < g7221-patch
-	patch -d re -p1 < re-patch
+#	patch -d re -p1 < re-patch
